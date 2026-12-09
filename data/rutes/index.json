@@ -1,0 +1,270 @@
+{
+ "versio": 1,
+ "font": "Catàleg de Valia: punt real de cada ruta (coordenades aproximades); traçats pendents",
+ "rutes": [
+  {
+   "id": "caldes",
+   "fitxer": "caldes.geojson",
+   "nom": {
+    "ca": "Itinerari termal de Caldes",
+    "es": "Itinerario termal de Caldes",
+    "en": "Caldes thermal trail",
+    "fr": "Itinéraire thermal de Caldes"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 5.4,
+   "desnivell_m": 82,
+   "dificultat": "facil",
+   "bbox": [
+    2.1668,
+    41.6326,
+    2.1668,
+    41.6326
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "fai",
+   "fitxer": "fai.geojson",
+   "nom": {
+    "ca": "Sant Miquel del Fai",
+    "es": "Sant Miquel del Fai",
+    "en": "Sant Miquel del Fai",
+    "fr": "Sant Miquel del Fai"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 4.1,
+   "desnivell_m": 190,
+   "dificultat": "dificil",
+   "bbox": [
+    2.1925,
+    41.7166,
+    2.1925,
+    41.7166
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "gallecs",
+   "fitxer": "gallecs.geojson",
+   "nom": {
+    "ca": "Gallecs en bicicleta",
+    "es": "Gallecs en bicicleta",
+    "en": "Gallecs by bike",
+    "fr": "Gallecs à vélo"
+   },
+   "activitat": "bicicleta",
+   "distancia_km": 12,
+   "desnivell_m": 40,
+   "dificultat": "facil",
+   "bbox": [
+    2.1987,
+    41.5603,
+    2.1987,
+    41.5603
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "fageda",
+   "fitxer": "fageda.geojson",
+   "nom": {
+    "ca": "Fageda de Santa Fe del Montseny",
+    "es": "Fageda de Santa Fe del Montseny",
+    "en": "Fageda de Santa Fe del Montseny",
+    "fr": "Fageda de Santa Fe del Montseny"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 4.5,
+   "desnivell_m": 120,
+   "dificultat": "facil",
+   "bbox": [
+    2.4626,
+    41.7766,
+    2.4626,
+    41.7766
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "turo",
+   "fitxer": "turo.geojson",
+   "nom": {
+    "ca": "Turó de l'Home des de Santa Fe",
+    "es": "Turó de l'Home desde Santa Fe",
+    "en": "Turó de l'Home from Santa Fe",
+    "fr": "Turó de l'Home depuis Santa Fe"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 11,
+   "desnivell_m": 620,
+   "dificultat": "dificil",
+   "bbox": [
+    2.4359,
+    41.7769,
+    2.4359,
+    41.7769
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "calma",
+   "fitxer": "calma.geojson",
+   "nom": {
+    "ca": "Pla de la Calma i Tagamanent",
+    "es": "Pla de la Calma y Tagamanent",
+    "en": "Pla de la Calma and Tagamanent",
+    "fr": "Pla de la Calma et Tagamanent"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 9,
+   "desnivell_m": 400,
+   "dificultat": "moderada",
+   "bbox": [
+    2.2903,
+    41.7476,
+    2.2903,
+    41.7476
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "porxada",
+   "fitxer": "porxada.geojson",
+   "nom": {
+    "ca": "Granollers: la Porxada i el mercat",
+    "es": "Granollers: la Porxada y el mercado",
+    "en": "Granollers: the Porxada and the market",
+    "fr": "Granollers : la Porxada et le marché"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 3.5,
+   "desnivell_m": 20,
+   "dificultat": "facil",
+   "bbox": [
+    2.2877,
+    41.6079,
+    2.2877,
+    41.6079
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "congost",
+   "fitxer": "congost.geojson",
+   "nom": {
+    "ca": "Riu Congost en bici",
+    "es": "Río Congost en bici",
+    "en": "Congost River by bike",
+    "fr": "Rivière Congost à vélo"
+   },
+   "activitat": "bicicleta",
+   "distancia_km": 14,
+   "desnivell_m": 30,
+   "dificultat": "facil",
+   "bbox": [
+    2.2705,
+    41.5885,
+    2.2705,
+    41.5885
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "cardedeu",
+   "fitxer": "cardedeu.geojson",
+   "nom": {
+    "ca": "Cardedeu i el Museu Tomàs Balvey",
+    "es": "Cardedeu y el Museu Tomàs Balvey",
+    "en": "Cardedeu and the Tomàs Balvey Museum",
+    "fr": "Cardedeu et le musée Tomàs Balvey"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 3,
+   "desnivell_m": 25,
+   "dificultat": "facil",
+   "bbox": [
+    2.3577,
+    41.6393,
+    2.3577,
+    41.6393
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "megalits",
+   "fitxer": "megalits.geojson",
+   "nom": {
+    "ca": "Ruta megalítica de la Roca",
+    "es": "Ruta megalítica de la Roca",
+    "en": "La Roca megalithic route",
+    "fr": "Route mégalithique de la Roca"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 8,
+   "desnivell_m": 280,
+   "dificultat": "moderada",
+   "bbox": [
+    2.3433,
+    41.5859,
+    2.3433,
+    41.5859
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "llinars",
+   "fitxer": "llinars.geojson",
+   "nom": {
+    "ca": "Castell Vell de Llinars",
+    "es": "Castell Vell de Llinars",
+    "en": "Castell Vell de Llinars",
+    "fr": "Castell Vell de Llinars"
+   },
+   "activitat": "a-peu",
+   "distancia_km": 6,
+   "desnivell_m": 250,
+   "dificultat": "moderada",
+   "bbox": [
+    2.412,
+    41.6439,
+    2.412,
+    41.6439
+   ],
+   "tracat": false,
+   "verificada": false
+  },
+  {
+   "id": "puig",
+   "fitxer": "puig.geojson",
+   "nom": {
+    "ca": "Puiggraciós i els Cingles de Bertí",
+    "es": "Puiggraciós y los Cingles de Bertí",
+    "en": "Puiggraciós and the Cingles de Bertí",
+    "fr": "Puiggraciós et les Cingles de Bertí"
+   },
+   "activitat": "corrent",
+   "distancia_km": 9,
+   "desnivell_m": 350,
+   "dificultat": "moderada",
+   "bbox": [
+    2.2297,
+    41.6797,
+    2.2297,
+    41.6797
+   ],
+   "tracat": false,
+   "verificada": false
+  }
+ ]
+}
