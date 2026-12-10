@@ -1649,110 +1649,17 @@ html.device.th-dark,html.device.th-dark body{background:#0D1210}
 .ios .aiprev-i{max-height:min(168px,calc(var(--H,852px) * .2))}
 .ios.kbd-on .aipane .aiprev-hint,.ios.kbd-on .aipane .aimapb,.ios.kbd-on .aipane .aiprev-c{display:none}
 
-/* 3 · IIT — Índex d'Impacte Territorial (Perfil, «El teu IIT», «Què és l'IIT?» i Resum de la ruta)
-   Una sola sèrie: el verd de la marca per a les marques; el text sempre amb els colors de text.
-   Nivells: baix (neutre), mitjà (verd suau), alt (verd ple). */
-.ios{--iit:var(--em-500);--iit-tx:var(--tint-tx);--iit-track:rgba(15,27,21,.08);--iit-grid:rgba(15,27,21,.09);--iit-ref:rgba(0,117,74,.45)}
-.ios.th-dark{--iit:#3DDC97;--iit-track:rgba(236,242,238,.12);--iit-grid:rgba(236,242,238,.12);--iit-ref:rgba(61,220,151,.5)}
-.ios .iit-sec{margin-top:14px}
-.ios .iitc{display:block;width:100%;padding:14px 16px 14px;border-radius:24px;background:var(--card);box-shadow:var(--sh1),inset 0 0 0 1px var(--hair);text-align:left;color:var(--ink)}
-.ios .iitc-h{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.ios .iitc-k{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--iit-tx)}
-.ios .iitc-q{display:grid;place-items:center;color:var(--label2)}
-.ios .iitc-row{display:flex;align-items:center;gap:14px;margin-top:8px}
-.ios .iitc-gw{position:relative;flex:none;width:74px;height:74px;display:grid;place-items:center}
-.ios .iitc-gw .iit-g{position:absolute;inset:0}
-.ios .iitc-gn{font-size:22px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--ink)}
-.ios .iit-gt{stroke:var(--iit-track)}
-.ios .iit-gv{stroke:var(--iit)}
-.ios .iit-sp{display:block;margin-top:6px}
-.ios .iit-sp path{stroke:var(--iit);opacity:.55}
-.ios .iit-sp circle{fill:var(--iit);stroke:var(--card);stroke-width:2}
-.ios .iitc-dims{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:12px}
-.ios .iitc-d{display:flex;flex-direction:column;align-items:center;gap:5px;color:var(--label2)}
-.ios .iitc-d i{display:block;width:100%;height:6px;border-radius:3px;background:var(--iit-track);overflow:hidden}
-.ios .iitc-d b{display:block;height:100%;border-radius:3px;background:var(--iit)}
-.ios .iit-lv{display:inline-flex;align-items:center;gap:5px;min-height:26px;padding:0 10px;border-radius:13px;font-size:13px;font-weight:700;background:var(--fill2);color:var(--label)}
-.ios .iit-lv.mitja{background:var(--tint-bg);color:var(--iit-tx)}
-.ios .iit-lv.alt{background:var(--em-700);color:#fff}
-.ios.th-dark .iit-lv.alt{background:#3DDC97;color:#062A1C}
-.ios .iit-dl{font-size:13px;font-weight:700;color:var(--label2)}
-.ios .iit-dl.up{color:var(--iit-tx)}
-/* pantalla «El teu IIT» */
-.ios .iitpg .iit{padding-top:6px}
-.ios .iit-hero{display:flex;align-items:center;gap:18px;padding:18px;border-radius:26px;background:var(--card);box-shadow:var(--sh1)}
-.ios .iit-hg{position:relative;flex:none;width:132px;height:132px;display:grid;place-items:center}
-.ios .iit-hg .iit-g{position:absolute;inset:0}
-.ios .iit-hn{display:flex;flex-direction:column;align-items:center;line-height:1}
-.ios .iit-hn b{font-size:38px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.ios .iit-hn span{font-size:12px;color:var(--label2);margin-top:4px}
-.ios .iit-hi{min-width:0}
-.ios .iit-mas{display:flex;align-items:flex-end;gap:6px;margin:14px 0 2px}
-.ios .iit-m{flex:none;width:76px;display:flex;justify-content:center}
-.ios .iit-bub{flex:1;min-width:0;margin-bottom:18px;padding:12px 14px;border-radius:18px;font-size:var(--t-sh);line-height:1.35}
-.ios .iit-demo{margin:4px 2px 0}
-.ios .iit-h2{margin:24px 0 10px}
-.ios .iit-dims{padding:6px 16px}
-.ios .iit-dr{display:flex;gap:12px;padding:12px 0}
-.ios .iit-dr + .iit-dr{box-shadow:inset 0 .5px 0 var(--sep)}
-.ios .iit-di{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:var(--tint-bg);color:var(--iit-tx)}
-.ios .iit-dv{font-variant-numeric:tabular-nums}
-.ios .iit-track{height:8px;margin-top:7px;border-radius:4px;background:var(--iit-track);overflow:hidden}
-.ios .iit-track b{display:block;height:100%;border-radius:4px;background:var(--iit);transform-origin:0 50%}
-.ios .iit-chart{position:relative;padding:12px 12px 14px}
-.ios .iit-evo{display:block;overflow:visible}
-.ios .iit-grid{stroke:var(--iit-grid);stroke-width:1}
-.ios .iit-ref{stroke:var(--iit-ref);stroke-width:1}
-.ios .iit-ax{font-size:11px;fill:var(--label2);font-variant-numeric:tabular-nums}
-.ios .iit-ax.on{font-weight:700;fill:var(--label)}
-.ios .iit-rl{font-size:10px;font-weight:700;fill:var(--iit-tx)}
-.ios .iit-bar path{fill:var(--iit);opacity:.62;transition:opacity .15s}
-.ios .iit-bar.last path,.ios .iit-bar.hl path{opacity:1}
-.ios .iit-bar{cursor:pointer;outline:none}
-.ios .iit-bar:focus-visible path{stroke:var(--ink);stroke-width:2}
-.ios .iit-b0{fill:var(--iit-grid)}
-.ios .iit-vl{font-size:12px;font-weight:800;fill:var(--ink);font-variant-numeric:tabular-nums}
-.ios .iit-tip{margin-top:6px;padding:8px 12px;border-radius:12px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600}
-.ios .iit-lvs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.ios .iit-lvc{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:12px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--hair)}
-.ios .iit-lvc.on{box-shadow:inset 0 0 0 2px var(--iit)}
-.ios .iit-lvi{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;margin-bottom:4px;background:var(--fill2);color:var(--label)}
-.ios .iit-lvc.mitja .iit-lvi{background:var(--tint-bg);color:var(--iit-tx)}
-.ios .iit-lvc.alt .iit-lvi{background:var(--em-700);color:#fff}
-.ios .iit-fites{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.ios .iit-f{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:18px;background:var(--card);box-shadow:inset 0 0 0 1px var(--hair);min-width:0}
-.ios .iit-f b{font-size:var(--t-sh);line-height:1.25}
-.ios .iit-fi{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;margin-bottom:4px;background:var(--fill2);color:var(--label3)}
-.ios .iit-f.ok .iit-fi{background:var(--tint-bg);color:var(--iit-tx)}
-.ios .iit-fp{font-weight:700;color:var(--label2);margin-top:auto;padding-top:4px}
-.ios .iit-f.ok .iit-fp{color:var(--iit-tx)}
-.ios .iit-acts .iit-a{width:100%}
-.ios .iit-chip{flex:none;min-width:48px;padding:4px 8px;border-radius:10px;text-align:center;font-weight:800;font-size:14px;font-variant-numeric:tabular-nums;background:var(--fill2);color:var(--label)}
-.ios .iit-chip.mitja{background:var(--tint-bg);color:var(--iit-tx)}
-.ios .iit-chip.alt{background:var(--em-700);color:#fff}
-.ios.th-dark .iit-chip.alt,.ios.th-dark .iit-lvc.alt .iit-lvi{background:#3DDC97;color:#062A1C}
-.ios .iit-ad{padding:2px 16px 12px 62px;display:flex;flex-direction:column;gap:4px}
-.ios .iit-ad[hidden]{display:none}
-.ios .iit-p{padding:14px 16px;margin-top:10px}
-.ios .iit-p p{margin:6px 0 0;line-height:1.45}
-.ios .iit-wr{display:flex;gap:12px;padding:10px 0}
-.ios .iit-f0{font-weight:700;font-variant-numeric:tabular-nums;padding:10px 12px;border-radius:12px;background:var(--fill);overflow-x:auto;white-space:nowrap}
-.ios .iit-ul{margin:6px 0 0;padding-left:20px;line-height:1.5}
-.ios .iit-res{color:var(--ink)}
-.ios.rm .iit-bar path,.ios.rm .iit-track b{transition:none}
-.ios .iit-at{display:flex;flex-direction:column;gap:1px;min-width:0}
-
-/* 4 · Crèdits de les fotos */
+/* 3 · Crèdits de les fotos */
 .ios .cr57-r{text-decoration:none;color:inherit}
 .ios .cr57-th{flex:none;width:44px;height:44px;border-radius:10px;background-size:cover;background-position:50% 50%;background-color:var(--fill2)}
 
-/* 5 · Microinteraccions (150–350 ms; sense animació amb «Reduir animacions») */
-.ios .iitc,.ios .iit-f,.ios .iit-lvc,.ios .bdg5{transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
+/* 4 · Microinteraccions (150–350 ms; sense animació amb «Reduir animacions») */
+.ios .bdg5{transition:transform .16s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease}
 .ios .tap57{transform:scale(.97)}
 .ios .sw{transition:background-color .22s ease}
 .ios .chip > span{transition:background-color .18s ease,color .18s ease,box-shadow .18s ease,transform .16s cubic-bezier(.2,.8,.2,1)}
 .ios .chip:active > span{transform:scale(.95)}
-.ios.rm .iitc,.ios.rm .iit-f,.ios.rm .iit-lvc,.ios.rm .bdg5,.ios.rm .chip > span{transition:none}
+.ios.rm .bdg5,.ios.rm .chip > span{transition:none}
 .ios.rm .tap57,.ios.rm .chip:active > span{transform:none}
 @media (prefers-reduced-motion:reduce){.ios .tap57,.ios .chip:active > span{transform:none}}
 
